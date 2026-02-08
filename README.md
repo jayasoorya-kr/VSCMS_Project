@@ -33,7 +33,7 @@ The system follows a decoupled client–server architecture using RESTful APIs.
 2. Install dependencies: `npm install`
 3. Start React app: `npm run dev`
 
-## 📡 API Endpoints
+##  API Endpoints
 * `POST /api/auth/login/` - User authentication
 * `GET /api/vendors/` - List all vendors
 * `GET /api/contracts/` - Manage service contracts 
