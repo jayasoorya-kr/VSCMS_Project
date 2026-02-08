@@ -1,25 +1,24 @@
 # Vendor & Service Contract Management System (VSCMS)
 
-[cite_start]An enterprise-oriented web application designed to help organizations manage vendors, Annual Maintenance Contracts (AMC), and service requests efficiently[cite: 355].
+An enterprise-oriented web application designed to help organizations manage vendors, Annual Maintenance Contracts (AMC), and service requests efficiently.
 
-## 🧩 Core Features
-* [cite_start]**Role-Based Access Control (RBAC):** Dedicated dashboards and permissions for Admin, Staff, and Vendors[cite: 3, 356].
-* [cite_start]**Contract Management:** Automated status tracking (Active, Expiring Soon, Expired) based on end dates[cite: 12, 172].
-* [cite_start]**Service Helpdesk:** Ticket workflow (Open → Assigned → In Progress → Completed) to manage maintenance issues[cite: 21, 292].
-* [cite_start]**Analytics Dashboard:** Visual representation of vendor statistics and contract health using Recharts[cite: 34, 358].
-* [cite_start]**Secure Authentication:** JWT-based stateless authentication for all users[cite: 145, 358].
+##  Core Features
+* **Role-Based Access Control (RBAC):** Dedicated dashboards and permissions for Admin, Staff, and Vendors.
+* **Contract Management:** Automated status tracking (Active, Expiring Soon, Expired) based on end dates.
+* **Service Helpdesk:** Ticket workflow (Open → Assigned → In Progress → Completed) to manage maintenance issues.
+* **Analytics Dashboard:** Visual representation of vendor statistics and contract health using Recharts.
+* **Secure Authentication:** JWT-based stateless authentication for all users.
 
-## 🛠 Tech Stack
-* [cite_start]**Backend:** Django, Django REST Framework (DRF), Simple JWT[cite: 41, 378].
-* [cite_start]**Frontend:** React.js, Tailwind CSS, Axios, Recharts[cite: 46, 384].
-* [cite_start]**Database:** SQLite (Development) / MySQL (Production)[cite: 45, 383].
-
-## 📐 System Architecture
-[cite_start]The system follows a decoupled client–server architecture using RESTful APIs[cite: 358].
-
+##  Tech Stack
+* **Backend:** Django, Django REST Framework (DRF), Simple JWT.
+* **Frontend:** React.js, Tailwind CSS, Axios, Recharts.
+* **Database:** SQLite (Development) / MySQL (Production).
+##  System Architecture
+The system follows a decoupled client–server architecture using RESTful APIs.
 
 
-## 🚀 Installation & Setup
+
+##  Installation & Setup
 
 ### Backend Setup
 1. Navigate to the backend folder: `cd backend`
@@ -35,8 +34,8 @@
 3. Start React app: `npm run dev`
 
 ## 📡 API Endpoints
-* [cite_start]`POST /api/auth/login/` - User authentication [cite: 191, 488]
-* [cite_start]`GET /api/vendors/` - List all vendors [cite: 191, 489]
-* [cite_start]`GET /api/contracts/` - Manage service contracts [cite: 57, 491]
-* [cite_start]`POST /api/service-requests/` - Raise maintenance tickets [cite: 191, 493]
-* [cite_start]`GET /api/dashboard/metrics/` - Fetch analytics data [cite: 60, 495]
+* `POST /api/auth/login/` - User authentication
+* `GET /api/vendors/` - List all vendors
+* `GET /api/contracts/` - Manage service contracts 
+* `POST /api/service-requests/` - Raise maintenance tickets 
+* `GET /api/dashboard/metrics/` - Fetch analytics data 
